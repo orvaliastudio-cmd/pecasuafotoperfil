@@ -1,257 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Teste Fotográfico IA — R$9 | Seu Retrato Profissional</title>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --bg:#0f1724; --card:#0b1320; --accent:#06b6d4; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
-      --max-width:1100px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-    }
-    *{box-sizing:border-box}
-    body{margin:0;background:linear-gradient(180deg,#071025 0%, #071b2a 100%);color:#e6eef6; -webkit-font-smoothing:antialiased}
-    .wrap{max-width:var(--max-width);margin:28px auto;padding:20px}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:12px}
-    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
-    .logo span{color:#041024}
-    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
-
-    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
-    .hero h1{font-size:28px;line-height:1.05;margin:0 0 14px}
-    .hero p{margin:0 0 18px;color:var(--muted)}
-    .badge{display:inline-block;background:var(--glass);padding:6px 10px;border-radius:999px;font-weight:600;color:var(--accent);font-size:13px;margin-bottom:12px}
-    .ctas{display:flex;gap:12px;flex-wrap:wrap}
-    .btn{background:var(--accent);color:#041024;padding:12px 16px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
-    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
-
-    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
-    form .row{display:flex;gap:10px;margin-bottom:10px}
-    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
-    input[type=text], input[type=email], input[type=tel], select, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
-    input[type=file]{color:var(--muted)}
-    .small{font-size:13px;color:var(--muted);margin-top:8px}
-
-    .benefits{display:flex;gap:12px;margin-top:18px}
-    .benefit{flex:1;background:rgba(255,255,255,0.03);padding:12px;border-radius:10px;text-align:center}
-    .benefit h4{margin:6px 0 4px}
-    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-    .step{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
-
-    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
-    .sample{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));height:160px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
-
-    footer{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
-    .legal{color:var(--muted);font-size:13px}
-
-    /* responsive */
-    @media (max-width:980px){
-      .hero{grid-template-columns:1fr;}
-      .hero .card{order:2}
-      .gallery{grid-template-columns:repeat(2,1fr)}
-      .how{grid-template-columns:repeat(2,1fr)}
-    }
-    @media (max-width:560px){
-      .wrap{padding:12px;margin:12px}
-      .brand .logo{width:36px;height:36px}
-      .hero h1{font-size:22px}
-      .gallery{grid-template-columns:1fr}
-      .how{grid-template-columns:1fr}
-    }
-
-    .note{font-size:13px;color:var(--muted)}
-    .price{font-weight:800;font-size:22px;color:var(--accent)}
-    .upsell{margin-top:12px;background:linear-gradient(90deg, rgba(6,182,212,0.06), rgba(124,58,237,0.03));padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.02)}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto de Perfil IA - Orvalia Estúdio</title>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <div class="logo"><span>IA</span></div>
+
+<form style="max-width: 600px; margin: auto; padding: 20px; font-family: sans-serif;">
+    <h2 style="text-align: center;">📸 Foto de Perfil IA <br />R$ 9,90</h2>
+    <h4 style="text-align: center;">Preencha seus dados e finalize seu pedido.</h4>
+    <p>
+        <label>Nome completo*</label><br />
+        <input style="width: 100%; padding: 10px; margin: 5px 0; border: 1px solid #ccc; border-radius: 8px;" name="nome" required="" type="text" />
+        <br />
+        <label>E-mail*</label><br />
+        <input style="width: 100%; padding: 10px; margin: 5px 0; border: 1px solid #ccc; border-radius: 8px;" name="email" required="" type="email" />
+        <br />
+        <label>WhatsApp com DDD*</label><br />
+        <input style="width: 100%; padding: 10px; margin: 5px 0; border: 1px solid #ccc; border-radius: 8px;" name="whatsapp" required="" type="tel" placeholder="(11) 99999-9999" />
+    </p>
+
+    <h3>Escolha o estilo da sua foto</h3>
+    <p>
+        <label><input name="estilo" required="" type="radio" value="profissional" /> 👔 Profissional (LinkedIn)</label><br />
+        <label><input name="estilo" required="" type="radio" value="casual" /> 😎 Casual (Redes sociais)</label>
+    </p>
+
+    <h3>Qual impressão deseja transmitir?</h3>
+    <p>
+        <label><input name="impressao" type="checkbox" value="Profissionalismo" /> Profissionalismo</label><br />
+        <label><input name="impressao" type="checkbox" value="Autoridade" /> Autoridade</label><br />
+        <label><input name="impressao" type="checkbox" value="Confiança" /> Confiança</label><br />
+        <label><input name="impressao" type="checkbox" value="Simpatia" /> Simpatia</label><br />
+        <label><input name="impressao" type="checkbox" value="Tranquilidade" /> Tranquilidade</label><br />
+        <label><input name="impressao" type="checkbox" value="Alegria" /> Alegria</label>
+    </p>
+
+    <h3>Envie sua foto base</h3>
+    <h3 style="font-size: 14px; color: #555; margin-top: 0; margin-bottom: 5px;">Por favor, envie uma foto estilo selfie, frontal, e nítida.</h3>
+    <p>
+        <input style="margin: 10px 0;" accept="image/*" name="foto" required="" type="file" />
+    </p>
+
+    <div style="background-color: #f9f9f9; padding: 15px; border-radius: 5px; font-family: sans-serif; font-size: 14px; color: #333;">
+        <div style="margin-bottom: 15px;">
+            <input id="lgpd_terms" name="lgpd_terms" required="" type="checkbox" /> 
+            <label for="lgpd_terms"> 
+                <strong>LI, COMPREENDO E CONCORDO</strong> com o <a href="https://drive.google.com/file/d/17iihNzHs4Q-k_RB3nWLeBJsUB3ysOiFO/view?usp=drive_link" target="_blank" rel="noopener">Termo de Uso e Privacidade (LGPD)</a> para a criação do meu ensaio por Inteligência Artificial.<br />
+                <em style="font-size: 12px;">(Obrigatório para prosseguir)</em> 
+            </label>
+        </div>
         <div>
-          <div style="font-weight:700">SeuEstudio IA</div>
-          <div class="note">Retratos profissionais em IA</div>
+            <input id="image_use" name="image_use" type="checkbox" /> 
+            <label for="image_use"> 
+                <strong>AUTORIZO</strong> o <strong>Orvalia Estúdio</strong> a utilizar as imagens <strong>geradas por IA</strong> (resultado final do trabalho) para a divulgação de seu portfólio em seus canais digitais.<br />
+                <em style="font-size: 12px;">(Esta autorização é opcional e não afeta a entrega do seu serviço)</em> 
+            </label>
         </div>
-      </div>
-      <nav>
-        <a href="#como">Como funciona</a>
-        <a href="#pacotes">Pacotes</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-    </header>
+    </div>
 
-    <section class="hero">
-      <div>
-        <div class="badge">Teste especial</div>
-        <h1>Seu retrato profissional em IA por apenas <span style="color:var(--accent)">R$9</span></h1>
-        <p>Envie 3 selfies simples e receba uma foto hiper‑realista, pronta para LinkedIn, site e redes. Entrega em até 48h — sem estúdio.</p>
+    <h3 style="text-align: center; margin-top: 20px;">
+        <a style="background: #00b2e3; color: white; padding: 14px 25px; border-radius: 8px; font-size: 18px; text-decoration: none; display: inline-block;" href="https://mpago.la/1QLzriA">
+            <strong> 💳 Finalizar Pagamento – R$ 9,9</strong>0 
+        </a>
+    </h3>
+    <p style="font-size: 14px; color: #555; margin-top: 10px;">*Ao clicar você será redirecionado (a) para ambiente seguro do Mercado Pago.</p>
+</form>
 
-        <div class="ctas">
-          <button class="btn" onclick="document.getElementById('form-section').scrollIntoView({behavior:'smooth'})">Quero meu teste por R$9</button>
-          <button class="btn ghost" onclick="document.getElementById('faq').scrollIntoView({behavior:'smooth'})">Saiba mais</button>
-        </div>
-
-        <div class="benefits" aria-hidden>
-          <div class="benefit card"><strong>Rápido</strong><div class="small">Entrega em até 48h</div></div>
-          <div class="benefit card"><strong>Realista</strong><div class="small">Qualidade de estúdio sem sair de casa</div></div>
-          <div class="benefit card"><strong>Seguro</strong><div class="small">Uso profissional e licença clara</div></div>
-        </div>
-
-        <div class="upsell">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px"><div>
-            <div style="font-size:14px;color:var(--muted)">Upgrade especial</div>
-            <div style="font-weight:700">20 fotos em 3 cenários por <span style="text-decoration:line-through;color:rgba(255,255,255,0.25)">R$199</span> <span style="color:var(--accent)">R$159</span> (24h após entrega)</div>
-          </div>
-          <button class="btn" onclick="alert('Esta ação fará o upsell no fluxo de pagamento — integrar no checkout')">Quero o upgrade</button>
-          </div>
-        </div>
-
-      </div>
-
-      <aside class="card" id="form-section">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
-          <div>
-            <div style="font-size:13px;color:var(--muted)">Oferta limitada</div>
-            <div class="price">R$9</div>
-            <div class="note">1 foto profissional • 48h de entrega • Retoque básico</div>
-          </div>
-          <div style="text-align:right">
-            <div style="font-size:12px;color:var(--muted)">Pagamento seguro</div>
-            <div style="font-size:12px;color:var(--muted)">PIX • Cartão</div>
-          </div>
-        </div>
-
-        <form id="leadForm" onsubmit="handleSubmit(event)">
-          <div class="row">
-            <div style="flex:1">
-              <label for="name">Nome completo</label>
-              <input id="name" name="name" type="text" required placeholder="Seu nome" />
-            </div>
-          </div>
-          <div class="row">
-            <div style="flex:1">
-              <label for="email">E‑mail</label>
-              <input id="email" name="email" type="email" required placeholder="seu@email.com" />
-            </div>
-            <div style="width:150px">
-              <label for="tel">WhatsApp</label>
-              <input id="tel" name="tel" type="tel" placeholder="(DD) 9xxxx‑xxxx" />
-            </div>
-          </div>
-
-          <div class="row">
-            <div style="flex:1">
-              <label for="role">Cargo / Objetivo (ex: LinkedIn, site)</label>
-              <input id="role" name="role" type="text" placeholder="Ex: Advogado / Perfil profissional" />
-            </div>
-          </div>
-
-          <div style="margin-bottom:8px">
-            <label for="style">Escolha o estilo</label>
-            <select id="style" name="style">
-              <option value="corporativo">Corporativo (formal)</option>
-              <option value="casual">Casual profissional</option>
-              <option value="lifestyle">Lifestyle (ambiente de trabalho)</option>
-              <option value="criativo">Criativo / pessoal</option>
-            </select>
-          </div>
-
-          <div style="margin-bottom:8px">
-            <label for="files">Envie 3 selfies (frente, meio‑corpo, sorriso)</label>
-            <input id="files" name="files" type="file" accept="image/*" multiple required />
-            <div class="small">Admitimos até 5 arquivos. Use fotos recentes, boa iluminação.</div>
-          </div>
-
-          <div style="margin-top:12px;display:flex;gap:8px;align-items:center;">
-            <input id="agree" type="checkbox" required />
-            <label for="agree" class="small">Li e concordo com os <a href="#" style="color:var(--accent)">termos de uso</a> e autorizo o uso das imagens para produção.</label>
-          </div>
-
-          <div style="margin-top:12px;display:flex;gap:8px">
-            <button type="submit" class="btn">Pagar R$9 e enviar fotos</button>
-            <button type="button" class="btn ghost" onclick="document.getElementById('faq').scrollIntoView({behavior:'smooth'})">Dúvidas?</button>
-          </div>
-
-          <div style="margin-top:10px;font-size:13px;color:var(--muted)">Após o pagamento, você receberá um link seguro para upload se preferir. Integre Stripe/Pagar.me/PIX no checkout.</div>
-        </form>
-
-      </aside>
-    </section>
-
-    <section id="como">
-      <h3 style="margin-top:28px">Como funciona</h3>
-      <div class="how">
-        <div class="step card"><strong>1. Compra</strong><div class="small">Pague R$9 e envie suas selfies</div></div>
-        <div class="step card"><strong>2. Produção</strong><div class="small">Geramos a foto e aplicamos retoque humano</div></div>
-        <div class="step card"><strong>3. Entrega</strong><div class="small">Receba por e‑mail/WhatsApp em até 48h</div></div>
-      </div>
-
-      <div class="gallery" aria-hidden>
-        <div class="sample">Antes → Depois</div>
-        <div class="sample">Antes → Depois</div>
-        <div class="sample">Antes → Depois</div>
-      </div>
-    </section>
-
-    <section id="pacotes">
-      <h3 style="margin-top:24px">Pacotes e upgrades</h3>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
-        <div class="card" style="flex:1;min-width:220px;padding:14px">
-          <div style="font-weight:700">Essência Profissional</div>
-          <div class="small">10 fotos • 3 looks • 2 cenários</div>
-          <div style="margin-top:10px;font-weight:700">R$149</div>
-        </div>
-        <div class="card" style="flex:1;min-width:220px;padding:14px;border:2px solid rgba(6,182,212,0.12)">
-          <div style="font-weight:700">Marca Profissional (Mais popular)</div>
-          <div class="small">20 fotos • moodboard • 4K • 2 revisões</div>
-          <div style="margin-top:10px;font-weight:700">R$299</div>
-        </div>
-        <div class="card" style="flex:1;min-width:220px;padding:14px">
-          <div style="font-weight:700">Imagem de Autoridade</div>
-          <div class="small">35 fotos • consultoria • licença completa</div>
-          <div style="margin-top:10px;font-weight:700">R$599</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <h3 style="margin-top:24px">Perguntas frequentes</h3>
-      <div style="display:grid;gap:10px;margin-top:10px">
-        <div class="card"><strong>Preciso ter câmera profissional?</strong><div class="small">Não. Três selfies de celular em boa luz já bastam.</div></div>
-        <div class="card"><strong>Como recebo a foto?</strong><div class="small">Envio por e‑mail/WhatsApp. Entregamos JPG alta resolução; no upgrade enviamos 4K e PNGs com fundo transparente quando solicitado.</div></div>
-        <div class="card"><strong>Posso usar comercialmente?</strong><div class="small">Sim. Pacotes maiores incluem licença profissional. Para publicidade paga ou revenda, aplicam‑se taxas adicionais.</div></div>
-      </div>
-    </section>
-
-    <footer>
-      <div class="legal">© 2025 SeuEstudio IA — Todos os direitos reservados</div>
-      <div style="display:flex;gap:12px;align-items:center">
-        <a href="https://instagram.com" style="color:var(--muted);text-decoration:none">Instagram</a>
-        <a href="https://wa.me/5511999999999" style="color:var(--accent);font-weight:700;text-decoration:none">Contactar WhatsApp</a>
-      </div>
-    </footer>
-  </div>
-
-  <script>
-    function handleSubmit(e){
-      e.preventDefault();
-      // Este é um mock: aqui você deve integrar Stripe, Pagar.me ou PIX
-      const form = document.getElementById('leadForm');
-      const data = new FormData(form);
-      // validar arquivos
-      const files = data.getAll('files');
-      if(!files || files.length < 1){ alert('Envie pelo menos 1 selfie.'); return; }
-      // Simular checkout
-      if(confirm('Simular pagamento de R$9? (substituir por integração real)')){
-        // enviar dados para seu backend (ex: /api/checkout) e redirecionar para gateway
-        alert('Pagamento simulado efetuado. Você receberá instruções por e‑mail. (Integre aqui seu gateway de pagamentos)');
-        form.reset();
-      }
-    }
-  </script>
 </body>
 </html>
